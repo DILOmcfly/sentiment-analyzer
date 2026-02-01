@@ -1,0 +1,501 @@
+review_id,business_name,category,date,season,rating,review_text,sentiment,review_length,helpful_votes
+REV-00003,Mont Cervin Palace,restaurant,2023-01-02,winter,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,6
+REV-00488,Mont Cervin Palace,hotel,2023-01-02,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,1
+REV-00098,Chez Vrony,restaurant,2023-01-03,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,2
+REV-00422,Findlerhof,restaurant,2023-01-07,winter,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,7
+REV-00386,Findlerhof,hotel,2023-01-07,winter,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,8
+REV-00179,Mont Cervin Palace,hotel,2023-01-08,winter,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,13
+REV-00459,Alpine Kitchen,restaurant,2023-01-10,winter,4,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,0
+REV-00044,Findlerhof,restaurant,2023-01-13,winter,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,12
+REV-00390,CERVO Mountain Resort,restaurant,2023-01-13,winter,2,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,8
+REV-00330,Zum See,hotel,2023-01-15,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,1
+REV-00483,The Omnia,restaurant,2023-01-17,winter,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,3
+REV-00391,Findlerhof,restaurant,2023-01-18,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,23
+REV-00035,CERVO Mountain Resort,restaurant,2023-01-20,winter,2,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,16
+REV-00037,Grand Hotel Zermatterhof,hotel,2023-01-21,winter,4,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,1
+REV-00346,Findlerhof,restaurant,2023-01-23,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,4
+REV-00287,The Omnia,restaurant,2023-01-24,winter,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,3
+REV-00013,CERVO Mountain Resort,hotel,2023-01-26,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,8
+REV-00264,Zum See,restaurant,2023-01-27,winter,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,3
+REV-00111,CERVO Mountain Resort,restaurant,2023-01-30,winter,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,1
+REV-00251,Grand Hotel Zermatterhof,hotel,2023-02-01,winter,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,1
+REV-00349,Chez Vrony,restaurant,2023-02-02,winter,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,2
+REV-00252,Grand Hotel Zermatterhof,restaurant,2023-02-05,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,2
+REV-00239,Chez Vrony,restaurant,2023-02-07,winter,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,5
+REV-00326,CERVO Mountain Resort,restaurant,2023-02-08,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,6
+REV-00136,Chez Vrony,hotel,2023-02-08,winter,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,1
+REV-00240,Zum See,hotel,2023-02-12,winter,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00102,Zum See,restaurant,2023-02-14,winter,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,5
+REV-00442,The Omnia,restaurant,2023-02-15,winter,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,21
+REV-00017,Mont Cervin Palace,restaurant,2023-02-21,winter,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,1
+REV-00144,Zum See,hotel,2023-02-21,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00165,Chez Vrony,restaurant,2023-02-22,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00303,Alpine Kitchen,hotel,2023-02-22,winter,2,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,3
+REV-00319,The Omnia,hotel,2023-02-23,winter,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,0
+REV-00174,Grand Hotel Zermatterhof,hotel,2023-02-23,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,1
+REV-00218,Alpine Kitchen,restaurant,2023-02-23,winter,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,6
+REV-00405,The Omnia,restaurant,2023-02-24,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00062,Chez Vrony,hotel,2023-02-25,winter,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,1
+REV-00344,Alpine Kitchen,restaurant,2023-02-26,winter,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,2
+REV-00360,Grand Hotel Zermatterhof,hotel,2023-02-27,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,4
+REV-00196,Zum See,hotel,2023-02-28,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,2
+REV-00077,Grand Hotel Zermatterhof,hotel,2023-03-03,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,7
+REV-00142,Findlerhof,restaurant,2023-03-04,winter,4,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00199,Alpine Kitchen,hotel,2023-03-05,winter,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,10
+REV-00307,Grand Hotel Zermatterhof,restaurant,2023-03-05,winter,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,3
+REV-00229,The Omnia,restaurant,2023-03-06,winter,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,11
+REV-00162,The Omnia,restaurant,2023-03-10,winter,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,5
+REV-00387,Grand Hotel Zermatterhof,hotel,2023-03-11,winter,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,1
+REV-00145,Mont Cervin Palace,hotel,2023-03-12,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00097,Chez Vrony,hotel,2023-03-13,winter,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,3
+REV-00372,Mont Cervin Palace,hotel,2023-03-16,winter,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,0
+REV-00155,The Omnia,restaurant,2023-03-17,winter,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,21
+REV-00250,Findlerhof,hotel,2023-03-18,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,9
+REV-00189,The Omnia,hotel,2023-03-20,winter,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,3
+REV-00210,Chez Vrony,hotel,2023-03-21,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00341,The Omnia,restaurant,2023-03-21,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,3
+REV-00272,Chez Vrony,restaurant,2023-03-22,winter,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,8
+REV-00315,Zum See,restaurant,2023-03-22,winter,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,9
+REV-00226,CERVO Mountain Resort,hotel,2023-03-23,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,1
+REV-00247,Zum See,hotel,2023-03-23,winter,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,2
+REV-00205,Grand Hotel Zermatterhof,restaurant,2023-03-25,winter,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,4
+REV-00486,Zum See,restaurant,2023-03-26,winter,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,11
+REV-00397,Alpine Kitchen,hotel,2023-03-26,winter,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,9
+REV-00200,Grand Hotel Zermatterhof,restaurant,2023-03-28,winter,4,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,7
+REV-00439,The Omnia,restaurant,2023-03-29,winter,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,6
+REV-00067,Mont Cervin Palace,restaurant,2023-03-29,winter,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,0
+REV-00052,Mont Cervin Palace,hotel,2023-03-29,winter,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,7
+REV-00126,Chez Vrony,hotel,2023-04-03,spring,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,2
+REV-00131,Findlerhof,restaurant,2023-04-03,spring,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,2
+REV-00221,Mont Cervin Palace,restaurant,2023-04-04,spring,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,5
+REV-00172,Mont Cervin Palace,hotel,2023-04-04,spring,4,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,0
+REV-00054,Chez Vrony,hotel,2023-04-06,spring,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,11
+REV-00441,Alpine Kitchen,restaurant,2023-04-10,spring,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,0
+REV-00110,The Omnia,restaurant,2023-04-11,spring,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00158,The Omnia,restaurant,2023-04-12,spring,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,7
+REV-00224,Zum See,restaurant,2023-04-12,spring,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,2
+REV-00141,Zum See,restaurant,2023-04-12,spring,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,16
+REV-00060,Mont Cervin Palace,restaurant,2023-04-13,spring,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,1
+REV-00320,Grand Hotel Zermatterhof,restaurant,2023-04-13,spring,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,1
+REV-00105,Alpine Kitchen,restaurant,2023-04-13,spring,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,11
+REV-00466,Mont Cervin Palace,restaurant,2023-04-15,spring,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,2
+REV-00042,Chez Vrony,hotel,2023-04-15,spring,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,3
+REV-00063,CERVO Mountain Resort,restaurant,2023-04-16,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,8
+REV-00414,CERVO Mountain Resort,restaurant,2023-04-16,spring,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,4
+REV-00436,CERVO Mountain Resort,restaurant,2023-04-19,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,6
+REV-00016,Findlerhof,hotel,2023-04-20,spring,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00133,Mont Cervin Palace,restaurant,2023-04-21,spring,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00167,Zum See,hotel,2023-04-21,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,1
+REV-00434,Mont Cervin Palace,hotel,2023-04-22,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00093,Alpine Kitchen,hotel,2023-04-27,spring,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,7
+REV-00343,Mont Cervin Palace,restaurant,2023-04-30,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00490,Findlerhof,restaurant,2023-05-04,spring,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,11
+REV-00091,CERVO Mountain Resort,restaurant,2023-05-05,spring,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00263,Mont Cervin Palace,hotel,2023-05-05,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00270,Grand Hotel Zermatterhof,hotel,2023-05-08,spring,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00273,Chez Vrony,restaurant,2023-05-09,spring,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,10
+REV-00156,Chez Vrony,hotel,2023-05-10,spring,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,1
+REV-00150,Findlerhof,hotel,2023-05-10,spring,2,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,1
+REV-00207,The Omnia,restaurant,2023-05-11,spring,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00294,The Omnia,hotel,2023-05-12,spring,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,2
+REV-00269,Findlerhof,hotel,2023-05-13,spring,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,2
+REV-00206,The Omnia,restaurant,2023-05-13,spring,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,0
+REV-00147,Chez Vrony,hotel,2023-05-14,spring,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,4
+REV-00148,CERVO Mountain Resort,hotel,2023-05-15,spring,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,3
+REV-00413,The Omnia,hotel,2023-05-16,spring,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,15
+REV-00328,Alpine Kitchen,restaurant,2023-05-18,spring,4,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,4
+REV-00473,Findlerhof,hotel,2023-05-19,spring,2,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,0
+REV-00317,The Omnia,restaurant,2023-05-21,spring,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,2
+REV-00498,Mont Cervin Palace,restaurant,2023-05-24,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00130,Mont Cervin Palace,hotel,2023-05-25,spring,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,3
+REV-00380,CERVO Mountain Resort,hotel,2023-05-30,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,1
+REV-00304,Mont Cervin Palace,restaurant,2023-06-01,summer,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,5
+REV-00099,Alpine Kitchen,restaurant,2023-06-02,summer,2,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,0
+REV-00212,Grand Hotel Zermatterhof,restaurant,2023-06-07,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,5
+REV-00072,CERVO Mountain Resort,hotel,2023-06-10,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,1
+REV-00173,Zum See,restaurant,2023-06-11,summer,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,3
+REV-00485,Chez Vrony,restaurant,2023-06-12,summer,2,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,4
+REV-00217,Mont Cervin Palace,restaurant,2023-06-15,summer,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,1
+REV-00030,Alpine Kitchen,restaurant,2023-06-19,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,0
+REV-00248,Alpine Kitchen,restaurant,2023-06-20,summer,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,17
+REV-00039,The Omnia,restaurant,2023-06-21,summer,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,5
+REV-00463,Alpine Kitchen,restaurant,2023-06-22,summer,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,6
+REV-00384,Grand Hotel Zermatterhof,restaurant,2023-06-23,summer,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,10
+REV-00186,Alpine Kitchen,restaurant,2023-06-25,summer,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,5
+REV-00324,Findlerhof,hotel,2023-06-29,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00331,Findlerhof,hotel,2023-06-29,summer,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,2
+REV-00192,Alpine Kitchen,hotel,2023-07-01,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,11
+REV-00401,Zum See,hotel,2023-07-03,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,0
+REV-00257,Alpine Kitchen,hotel,2023-07-10,summer,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,13
+REV-00356,The Omnia,restaurant,2023-07-13,summer,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,5
+REV-00305,CERVO Mountain Resort,hotel,2023-07-15,summer,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,6
+REV-00059,Mont Cervin Palace,hotel,2023-07-16,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,0
+REV-00191,Grand Hotel Zermatterhof,restaurant,2023-07-22,summer,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00127,Grand Hotel Zermatterhof,hotel,2023-07-25,summer,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,8
+REV-00379,Zum See,restaurant,2023-07-28,summer,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,8
+REV-00448,Chez Vrony,hotel,2023-07-30,summer,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,6
+REV-00500,Mont Cervin Palace,restaurant,2023-07-30,summer,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,21
+REV-00470,CERVO Mountain Resort,hotel,2023-07-31,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,16
+REV-00399,Alpine Kitchen,hotel,2023-08-05,summer,4,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,6
+REV-00033,Alpine Kitchen,restaurant,2023-08-05,summer,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,0
+REV-00374,Mont Cervin Palace,hotel,2023-08-05,summer,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,5
+REV-00316,Mont Cervin Palace,restaurant,2023-08-08,summer,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,5
+REV-00288,Zum See,hotel,2023-08-09,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,3
+REV-00496,The Omnia,restaurant,2023-08-11,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,2
+REV-00140,Alpine Kitchen,restaurant,2023-08-11,summer,2,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,17
+REV-00480,Findlerhof,restaurant,2023-08-12,summer,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,3
+REV-00338,Grand Hotel Zermatterhof,hotel,2023-08-13,summer,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,6
+REV-00462,Chez Vrony,hotel,2023-08-14,summer,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,5
+REV-00081,CERVO Mountain Resort,hotel,2023-08-23,summer,4,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,9
+REV-00355,Mont Cervin Palace,restaurant,2023-08-24,summer,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,0
+REV-00115,Alpine Kitchen,hotel,2023-08-26,summer,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,5
+REV-00109,Chez Vrony,hotel,2023-08-29,summer,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00362,Chez Vrony,restaurant,2023-08-31,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,5
+REV-00119,Findlerhof,hotel,2023-08-31,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,11
+REV-00367,Mont Cervin Palace,restaurant,2023-09-04,autumn,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,16
+REV-00375,Mont Cervin Palace,restaurant,2023-09-06,autumn,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,0
+REV-00318,CERVO Mountain Resort,hotel,2023-09-06,autumn,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,0
+REV-00187,Findlerhof,hotel,2023-09-07,autumn,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,8
+REV-00048,Alpine Kitchen,restaurant,2023-09-07,autumn,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,3
+REV-00359,CERVO Mountain Resort,hotel,2023-09-08,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,14
+REV-00475,Findlerhof,restaurant,2023-09-11,autumn,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,3
+REV-00340,The Omnia,hotel,2023-09-11,autumn,4,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,0
+REV-00283,Grand Hotel Zermatterhof,restaurant,2023-09-11,autumn,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,2
+REV-00431,Grand Hotel Zermatterhof,hotel,2023-09-16,autumn,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00241,CERVO Mountain Resort,restaurant,2023-09-17,autumn,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,14
+REV-00180,Chez Vrony,hotel,2023-09-19,autumn,4,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,0
+REV-00383,Alpine Kitchen,restaurant,2023-09-21,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,4
+REV-00335,Zum See,hotel,2023-09-25,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00258,Chez Vrony,hotel,2023-09-26,autumn,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,5
+REV-00090,Grand Hotel Zermatterhof,hotel,2023-10-01,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,3
+REV-00410,Grand Hotel Zermatterhof,hotel,2023-10-02,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00079,Alpine Kitchen,restaurant,2023-10-06,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,2
+REV-00220,Alpine Kitchen,hotel,2023-10-07,autumn,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,9
+REV-00121,CERVO Mountain Resort,restaurant,2023-10-09,autumn,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,8
+REV-00034,Findlerhof,restaurant,2023-10-12,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,14
+REV-00051,Chez Vrony,restaurant,2023-10-14,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,17
+REV-00376,Findlerhof,restaurant,2023-10-17,autumn,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,1
+REV-00204,Chez Vrony,restaurant,2023-10-18,autumn,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,11
+REV-00481,Zum See,restaurant,2023-10-18,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,4
+REV-00312,Mont Cervin Palace,restaurant,2023-10-23,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00472,Chez Vrony,restaurant,2023-10-24,autumn,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,17
+REV-00185,The Omnia,restaurant,2023-10-24,autumn,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00426,Alpine Kitchen,restaurant,2023-10-26,autumn,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,3
+REV-00073,CERVO Mountain Resort,restaurant,2023-10-26,autumn,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00129,Zum See,restaurant,2023-10-30,autumn,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00381,Grand Hotel Zermatterhof,restaurant,2023-10-30,autumn,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00069,Findlerhof,restaurant,2023-11-01,autumn,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,0
+REV-00278,Alpine Kitchen,restaurant,2023-11-01,autumn,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,5
+REV-00354,Alpine Kitchen,hotel,2023-11-02,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00492,Grand Hotel Zermatterhof,restaurant,2023-11-03,autumn,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,4
+REV-00262,Grand Hotel Zermatterhof,restaurant,2023-11-04,autumn,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,23
+REV-00424,Zum See,hotel,2023-11-04,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,3
+REV-00418,Chez Vrony,restaurant,2023-11-05,autumn,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,1
+REV-00228,The Omnia,hotel,2023-11-05,autumn,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,2
+REV-00118,Mont Cervin Palace,restaurant,2023-11-06,autumn,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,1
+REV-00061,CERVO Mountain Resort,hotel,2023-11-06,autumn,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,2
+REV-00454,The Omnia,hotel,2023-11-09,autumn,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,11
+REV-00055,Zum See,hotel,2023-11-10,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,4
+REV-00057,Chez Vrony,restaurant,2023-11-10,autumn,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,0
+REV-00412,Alpine Kitchen,hotel,2023-11-12,autumn,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,14
+REV-00377,Chez Vrony,restaurant,2023-11-12,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,9
+REV-00125,Alpine Kitchen,hotel,2023-11-13,autumn,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,1
+REV-00266,Findlerhof,hotel,2023-11-13,autumn,4,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,6
+REV-00215,Alpine Kitchen,hotel,2023-11-13,autumn,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,6
+REV-00092,CERVO Mountain Resort,hotel,2023-11-15,autumn,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,6
+REV-00458,Alpine Kitchen,hotel,2023-11-19,autumn,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,3
+REV-00058,The Omnia,hotel,2023-11-20,autumn,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00108,Alpine Kitchen,restaurant,2023-11-21,autumn,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,7
+REV-00282,Mont Cervin Palace,hotel,2023-11-23,autumn,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,2
+REV-00322,Chez Vrony,restaurant,2023-11-25,autumn,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,6
+REV-00047,Mont Cervin Palace,restaurant,2023-11-27,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,1
+REV-00333,Mont Cervin Palace,restaurant,2023-11-28,autumn,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00087,The Omnia,restaurant,2023-11-28,autumn,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,6
+REV-00285,Zum See,hotel,2023-12-02,winter,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,4
+REV-00478,CERVO Mountain Resort,restaurant,2023-12-02,winter,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,4
+REV-00298,Zum See,hotel,2023-12-02,winter,2,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,1
+REV-00146,Grand Hotel Zermatterhof,hotel,2023-12-03,winter,4,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,0
+REV-00423,Alpine Kitchen,restaurant,2023-12-04,winter,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00329,Grand Hotel Zermatterhof,hotel,2023-12-05,winter,2,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,2
+REV-00025,Alpine Kitchen,restaurant,2023-12-05,winter,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,3
+REV-00444,Findlerhof,hotel,2023-12-05,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,2
+REV-00370,The Omnia,hotel,2023-12-05,winter,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,0
+REV-00301,The Omnia,restaurant,2023-12-06,winter,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,0
+REV-00084,Zum See,restaurant,2023-12-08,winter,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,0
+REV-00327,Chez Vrony,hotel,2023-12-10,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,4
+REV-00049,CERVO Mountain Resort,restaurant,2023-12-11,winter,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,3
+REV-00107,Findlerhof,restaurant,2023-12-13,winter,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,2
+REV-00170,Zum See,restaurant,2023-12-14,winter,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,4
+REV-00244,Grand Hotel Zermatterhof,restaurant,2023-12-14,winter,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,2
+REV-00406,Findlerhof,hotel,2023-12-15,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,11
+REV-00482,CERVO Mountain Resort,restaurant,2023-12-18,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,5
+REV-00281,Findlerhof,restaurant,2023-12-20,winter,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,11
+REV-00438,CERVO Mountain Resort,hotel,2023-12-20,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,8
+REV-00001,Zum See,restaurant,2023-12-20,winter,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,2
+REV-00177,Findlerhof,hotel,2023-12-20,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,5
+REV-00117,Chez Vrony,restaurant,2023-12-20,winter,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,8
+REV-00043,Findlerhof,hotel,2023-12-22,winter,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,0
+REV-00452,Zum See,hotel,2023-12-23,winter,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,4
+REV-00190,Grand Hotel Zermatterhof,restaurant,2023-12-26,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00195,The Omnia,hotel,2023-12-27,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,2
+REV-00027,Chez Vrony,hotel,2023-12-27,winter,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,1
+REV-00393,Chez Vrony,restaurant,2023-12-29,winter,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,2
+REV-00235,The Omnia,hotel,2024-01-01,winter,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,1
+REV-00112,Zum See,restaurant,2024-01-03,winter,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,0
+REV-00420,Chez Vrony,hotel,2024-01-05,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,6
+REV-00253,Findlerhof,restaurant,2024-01-06,winter,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,9
+REV-00208,Chez Vrony,hotel,2024-01-07,winter,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,5
+REV-00292,Chez Vrony,hotel,2024-01-07,winter,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,0
+REV-00449,Zum See,hotel,2024-01-10,winter,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,2
+REV-00291,CERVO Mountain Resort,restaurant,2024-01-10,winter,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00163,Grand Hotel Zermatterhof,hotel,2024-01-17,winter,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,5
+REV-00388,CERVO Mountain Resort,restaurant,2024-01-18,winter,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,0
+REV-00427,Chez Vrony,restaurant,2024-01-21,winter,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,2
+REV-00157,Chez Vrony,restaurant,2024-01-26,winter,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,5
+REV-00491,The Omnia,hotel,2024-01-28,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,3
+REV-00096,Mont Cervin Palace,hotel,2024-01-28,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,3
+REV-00002,Mont Cervin Palace,hotel,2024-01-30,winter,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,15
+REV-00103,Grand Hotel Zermatterhof,restaurant,2024-01-31,winter,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,1
+REV-00223,The Omnia,hotel,2024-01-31,winter,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,0
+REV-00202,Findlerhof,restaurant,2024-02-01,winter,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,0
+REV-00416,The Omnia,restaurant,2024-02-02,winter,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,2
+REV-00026,CERVO Mountain Resort,restaurant,2024-02-03,winter,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,7
+REV-00411,Zum See,hotel,2024-02-03,winter,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,1
+REV-00031,CERVO Mountain Resort,hotel,2024-02-08,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,4
+REV-00314,Zum See,restaurant,2024-02-09,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,16
+REV-00446,CERVO Mountain Resort,restaurant,2024-02-10,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,14
+REV-00188,Chez Vrony,hotel,2024-02-10,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,4
+REV-00041,Mont Cervin Palace,restaurant,2024-02-11,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,0
+REV-00325,Alpine Kitchen,hotel,2024-02-11,winter,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,15
+REV-00160,Findlerhof,restaurant,2024-02-13,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,6
+REV-00332,The Omnia,hotel,2024-02-15,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,7
+REV-00477,Chez Vrony,hotel,2024-02-17,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00321,Alpine Kitchen,hotel,2024-02-21,winter,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,3
+REV-00366,Grand Hotel Zermatterhof,restaurant,2024-02-23,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,2
+REV-00430,Alpine Kitchen,hotel,2024-02-23,winter,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,0
+REV-00085,Alpine Kitchen,restaurant,2024-02-26,winter,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,1
+REV-00306,Mont Cervin Palace,hotel,2024-02-27,winter,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,18
+REV-00363,Chez Vrony,hotel,2024-02-28,winter,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,3
+REV-00222,CERVO Mountain Resort,hotel,2024-02-29,winter,4,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,4
+REV-00339,Alpine Kitchen,restaurant,2024-03-01,winter,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,3
+REV-00456,Grand Hotel Zermatterhof,restaurant,2024-03-09,winter,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,3
+REV-00056,Zum See,restaurant,2024-03-11,winter,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,12
+REV-00154,The Omnia,restaurant,2024-03-12,winter,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,3
+REV-00484,Mont Cervin Palace,hotel,2024-03-14,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,4
+REV-00181,Grand Hotel Zermatterhof,restaurant,2024-03-16,winter,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,2
+REV-00246,Grand Hotel Zermatterhof,hotel,2024-03-16,winter,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,13
+REV-00159,Alpine Kitchen,hotel,2024-03-16,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00290,Grand Hotel Zermatterhof,hotel,2024-03-17,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,4
+REV-00080,Zum See,hotel,2024-03-18,winter,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,0
+REV-00408,Grand Hotel Zermatterhof,restaurant,2024-03-18,winter,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00419,Chez Vrony,hotel,2024-03-21,winter,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,5
+REV-00183,CERVO Mountain Resort,hotel,2024-03-22,winter,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,12
+REV-00243,Findlerhof,restaurant,2024-03-23,winter,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,12
+REV-00213,CERVO Mountain Resort,hotel,2024-03-24,winter,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,5
+REV-00468,The Omnia,hotel,2024-03-25,winter,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,10
+REV-00078,The Omnia,restaurant,2024-03-25,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,0
+REV-00201,Grand Hotel Zermatterhof,restaurant,2024-03-25,winter,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,5
+REV-00279,Findlerhof,hotel,2024-03-26,winter,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,6
+REV-00064,Zum See,restaurant,2024-03-27,winter,4,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,2
+REV-00214,Chez Vrony,hotel,2024-03-30,winter,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,1
+REV-00437,Zum See,hotel,2024-04-01,spring,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,0
+REV-00334,Chez Vrony,hotel,2024-04-02,spring,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,0
+REV-00351,Findlerhof,restaurant,2024-04-04,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,3
+REV-00432,Alpine Kitchen,hotel,2024-04-04,spring,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,7
+REV-00467,Chez Vrony,hotel,2024-04-05,spring,2,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,1
+REV-00198,Mont Cervin Palace,hotel,2024-04-05,spring,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,11
+REV-00268,Alpine Kitchen,hotel,2024-04-05,spring,2,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,6
+REV-00020,Chez Vrony,restaurant,2024-04-05,spring,2,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,1
+REV-00407,Alpine Kitchen,restaurant,2024-04-06,spring,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,2
+REV-00152,Mont Cervin Palace,hotel,2024-04-07,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,1
+REV-00260,Grand Hotel Zermatterhof,hotel,2024-04-07,spring,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00143,The Omnia,hotel,2024-04-10,spring,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,3
+REV-00132,Zum See,hotel,2024-04-10,spring,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,1
+REV-00440,Mont Cervin Palace,restaurant,2024-04-11,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00014,Findlerhof,hotel,2024-04-11,spring,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00153,CERVO Mountain Resort,restaurant,2024-04-14,spring,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,0
+REV-00394,Mont Cervin Palace,restaurant,2024-04-15,spring,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,7
+REV-00309,Zum See,hotel,2024-04-15,spring,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,7
+REV-00032,Grand Hotel Zermatterhof,hotel,2024-04-17,spring,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,0
+REV-00216,Chez Vrony,restaurant,2024-04-17,spring,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,1
+REV-00368,CERVO Mountain Resort,hotel,2024-04-19,spring,2,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,11
+REV-00336,Chez Vrony,hotel,2024-04-21,spring,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00116,Chez Vrony,hotel,2024-04-21,spring,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,10
+REV-00378,The Omnia,restaurant,2024-04-22,spring,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00194,Alpine Kitchen,hotel,2024-04-25,spring,2,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,5
+REV-00082,Alpine Kitchen,hotel,2024-04-26,spring,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,4
+REV-00225,Grand Hotel Zermatterhof,restaurant,2024-04-28,spring,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,1
+REV-00297,Alpine Kitchen,restaurant,2024-04-30,spring,2,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,7
+REV-00151,Alpine Kitchen,hotel,2024-05-02,spring,4,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,11
+REV-00065,The Omnia,restaurant,2024-05-04,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,1
+REV-00373,Mont Cervin Palace,hotel,2024-05-05,spring,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,0
+REV-00425,Zum See,hotel,2024-05-05,spring,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,0
+REV-00095,Alpine Kitchen,restaurant,2024-05-09,spring,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,7
+REV-00029,CERVO Mountain Resort,restaurant,2024-05-12,spring,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,4
+REV-00176,Alpine Kitchen,restaurant,2024-05-12,spring,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,0
+REV-00209,Mont Cervin Palace,restaurant,2024-05-12,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00050,Mont Cervin Palace,hotel,2024-05-14,spring,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,1
+REV-00015,Findlerhof,restaurant,2024-05-21,spring,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00277,Chez Vrony,hotel,2024-05-24,spring,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,8
+REV-00094,Chez Vrony,hotel,2024-05-25,spring,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,4
+REV-00296,CERVO Mountain Resort,restaurant,2024-05-27,spring,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,3
+REV-00182,Zum See,hotel,2024-05-27,spring,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,0
+REV-00104,Zum See,hotel,2024-05-29,spring,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,3
+REV-00005,Chez Vrony,restaurant,2024-06-03,summer,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,0
+REV-00010,Alpine Kitchen,hotel,2024-06-07,summer,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,6
+REV-00455,Findlerhof,hotel,2024-06-07,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00286,Alpine Kitchen,restaurant,2024-06-11,summer,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00011,Zum See,restaurant,2024-06-11,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00245,Chez Vrony,restaurant,2024-06-15,summer,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,0
+REV-00489,Alpine Kitchen,hotel,2024-06-15,summer,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,15
+REV-00021,Alpine Kitchen,restaurant,2024-06-17,summer,4,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,4
+REV-00392,Grand Hotel Zermatterhof,hotel,2024-06-20,summer,2,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,2
+REV-00385,CERVO Mountain Resort,hotel,2024-06-20,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,6
+REV-00233,CERVO Mountain Resort,hotel,2024-06-22,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,4
+REV-00178,Chez Vrony,restaurant,2024-06-23,summer,4,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,2
+REV-00353,Grand Hotel Zermatterhof,restaurant,2024-06-25,summer,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,5
+REV-00128,Chez Vrony,restaurant,2024-06-27,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,9
+REV-00371,Mont Cervin Palace,hotel,2024-07-02,summer,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,0
+REV-00137,Grand Hotel Zermatterhof,hotel,2024-07-04,summer,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,3
+REV-00028,Mont Cervin Palace,restaurant,2024-07-05,summer,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,3
+REV-00023,The Omnia,restaurant,2024-07-07,summer,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,1
+REV-00348,CERVO Mountain Resort,hotel,2024-07-08,summer,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,0
+REV-00465,CERVO Mountain Resort,restaurant,2024-07-09,summer,4,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,16
+REV-00433,CERVO Mountain Resort,restaurant,2024-07-10,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,4
+REV-00019,Alpine Kitchen,restaurant,2024-07-15,summer,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,2
+REV-00227,Findlerhof,hotel,2024-07-15,summer,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,18
+REV-00008,CERVO Mountain Resort,restaurant,2024-07-15,summer,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,10
+REV-00464,The Omnia,restaurant,2024-07-16,summer,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,4
+REV-00293,Chez Vrony,restaurant,2024-07-17,summer,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,8
+REV-00086,CERVO Mountain Resort,restaurant,2024-07-17,summer,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,1
+REV-00265,Grand Hotel Zermatterhof,restaurant,2024-07-18,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,10
+REV-00396,Alpine Kitchen,restaurant,2024-07-19,summer,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,13
+REV-00100,Findlerhof,restaurant,2024-07-19,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,0
+REV-00499,Chez Vrony,hotel,2024-07-20,summer,5,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,18
+REV-00006,Grand Hotel Zermatterhof,restaurant,2024-07-21,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,0
+REV-00457,Grand Hotel Zermatterhof,hotel,2024-07-22,summer,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,0
+REV-00369,Grand Hotel Zermatterhof,restaurant,2024-07-24,summer,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,1
+REV-00311,Chez Vrony,restaurant,2024-07-25,summer,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,2
+REV-00295,Zum See,restaurant,2024-07-25,summer,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00313,Chez Vrony,restaurant,2024-07-27,summer,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,0
+REV-00460,Alpine Kitchen,restaurant,2024-07-29,summer,2,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00435,Findlerhof,hotel,2024-07-30,summer,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,0
+REV-00345,CERVO Mountain Resort,restaurant,2024-07-31,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,2
+REV-00038,Mont Cervin Palace,hotel,2024-07-31,summer,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,0
+REV-00275,CERVO Mountain Resort,restaurant,2024-07-31,summer,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,3
+REV-00113,Grand Hotel Zermatterhof,restaurant,2024-08-02,summer,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,13
+REV-00398,The Omnia,restaurant,2024-08-02,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,2
+REV-00171,Findlerhof,hotel,2024-08-02,summer,4,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,5
+REV-00403,Findlerhof,hotel,2024-08-03,summer,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,3
+REV-00382,Mont Cervin Palace,restaurant,2024-08-06,summer,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,5
+REV-00417,Grand Hotel Zermatterhof,hotel,2024-08-08,summer,4,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00342,Grand Hotel Zermatterhof,hotel,2024-08-09,summer,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,3
+REV-00255,Grand Hotel Zermatterhof,hotel,2024-08-10,summer,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,0
+REV-00168,Mont Cervin Palace,restaurant,2024-08-10,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,1
+REV-00267,The Omnia,restaurant,2024-08-11,summer,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,5
+REV-00361,Zum See,hotel,2024-08-12,summer,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,2
+REV-00184,Findlerhof,restaurant,2024-08-12,summer,4,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,10
+REV-00066,CERVO Mountain Resort,hotel,2024-08-13,summer,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,3
+REV-00166,Mont Cervin Palace,hotel,2024-08-14,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,9
+REV-00347,The Omnia,hotel,2024-08-15,summer,4,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,5
+REV-00040,CERVO Mountain Resort,hotel,2024-08-15,summer,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,2
+REV-00009,Zum See,restaurant,2024-08-16,summer,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,4
+REV-00236,Zum See,hotel,2024-08-18,summer,1,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,6
+REV-00138,Grand Hotel Zermatterhof,restaurant,2024-08-24,summer,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,6
+REV-00149,Zum See,hotel,2024-08-25,summer,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,0
+REV-00497,Findlerhof,hotel,2024-08-26,summer,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,4
+REV-00274,Grand Hotel Zermatterhof,hotel,2024-08-29,summer,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,12
+REV-00428,Grand Hotel Zermatterhof,hotel,2024-08-29,summer,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,10
+REV-00447,Findlerhof,restaurant,2024-08-29,summer,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,21
+REV-00299,Zum See,restaurant,2024-08-30,summer,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,4
+REV-00358,CERVO Mountain Resort,hotel,2024-08-31,summer,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,4
+REV-00421,Mont Cervin Palace,restaurant,2024-08-31,summer,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,7
+REV-00471,Grand Hotel Zermatterhof,restaurant,2024-09-03,autumn,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,0
+REV-00302,Alpine Kitchen,hotel,2024-09-03,autumn,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,3
+REV-00451,Findlerhof,restaurant,2024-09-03,autumn,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,7
+REV-00415,Zum See,hotel,2024-09-03,autumn,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,4
+REV-00289,Alpine Kitchen,restaurant,2024-09-03,autumn,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,1
+REV-00068,Mont Cervin Palace,restaurant,2024-09-12,autumn,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,8
+REV-00122,Alpine Kitchen,hotel,2024-09-12,autumn,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,11
+REV-00123,Zum See,hotel,2024-09-13,autumn,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,1
+REV-00280,Grand Hotel Zermatterhof,restaurant,2024-09-13,autumn,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,7
+REV-00169,Chez Vrony,hotel,2024-09-15,autumn,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00070,The Omnia,hotel,2024-09-16,autumn,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,21
+REV-00494,Grand Hotel Zermatterhof,hotel,2024-09-16,autumn,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,1
+REV-00310,Alpine Kitchen,restaurant,2024-09-16,autumn,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,1
+REV-00134,Mont Cervin Palace,restaurant,2024-09-16,autumn,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,2
+REV-00453,The Omnia,restaurant,2024-09-21,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,2
+REV-00197,Findlerhof,hotel,2024-09-21,autumn,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,6
+REV-00231,Zum See,hotel,2024-09-21,autumn,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,7
+REV-00357,CERVO Mountain Resort,restaurant,2024-09-21,autumn,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,0
+REV-00249,Findlerhof,restaurant,2024-09-21,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,16
+REV-00139,Findlerhof,restaurant,2024-09-22,autumn,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,2
+REV-00284,Findlerhof,restaurant,2024-09-22,autumn,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,0
+REV-00046,Alpine Kitchen,restaurant,2024-09-22,autumn,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,5
+REV-00409,Chez Vrony,hotel,2024-09-25,autumn,5,"Farm-to-table done right. Freshest trout I have ever tasted, caught that morning.",positive,81,11
+REV-00114,Mont Cervin Palace,restaurant,2024-09-26,autumn,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,8
+REV-00089,Alpine Kitchen,restaurant,2024-09-29,autumn,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,10
+REV-00004,Zum See,restaurant,2024-09-30,autumn,5,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,4
+REV-00075,Mont Cervin Palace,restaurant,2024-10-02,autumn,3,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,6
+REV-00364,Findlerhof,hotel,2024-10-03,autumn,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,3
+REV-00476,Findlerhof,restaurant,2024-10-04,autumn,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,24
+REV-00495,Grand Hotel Zermatterhof,hotel,2024-10-05,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,3
+REV-00445,Grand Hotel Zermatterhof,restaurant,2024-10-06,autumn,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,8
+REV-00203,Zum See,hotel,2024-10-08,autumn,2,Waited 40 minutes for a table despite reservation. Another 25 for drink orders. Appalling.,negative,90,0
+REV-00238,Grand Hotel Zermatterhof,restaurant,2024-10-08,autumn,4,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,0
+REV-00230,Mont Cervin Palace,hotel,2024-10-09,autumn,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,4
+REV-00479,Zum See,restaurant,2024-10-12,autumn,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,17
+REV-00083,Alpine Kitchen,restaurant,2024-10-12,autumn,2,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,2
+REV-00234,Findlerhof,hotel,2024-10-12,autumn,4,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,3
+REV-00045,Alpine Kitchen,restaurant,2024-10-12,autumn,1,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,1
+REV-00493,Grand Hotel Zermatterhof,hotel,2024-10-18,autumn,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,1
+REV-00350,Findlerhof,hotel,2024-10-18,autumn,4,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,4
+REV-00237,Grand Hotel Zermatterhof,restaurant,2024-10-20,autumn,4,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,1
+REV-00365,Findlerhof,restaurant,2024-10-20,autumn,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,14
+REV-00076,Grand Hotel Zermatterhof,hotel,2024-10-25,autumn,2,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,6
+REV-00256,Chez Vrony,restaurant,2024-10-27,autumn,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,4
+REV-00276,Mont Cervin Palace,restaurant,2024-10-28,autumn,1,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,3
+REV-00323,Mont Cervin Palace,hotel,2024-10-29,autumn,4,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,5
+REV-00036,CERVO Mountain Resort,hotel,2024-10-29,autumn,4,The restaurant deserves its own review — Michelin-worthy cuisine with local ingredients.,positive,88,8
+REV-00352,Zum See,hotel,2024-10-31,autumn,1,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,9
+REV-00395,CERVO Mountain Resort,hotel,2024-10-31,autumn,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,2
+REV-00106,Grand Hotel Zermatterhof,restaurant,2024-11-01,autumn,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,1
+REV-00242,Zum See,hotel,2024-11-02,autumn,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,15
+REV-00088,Alpine Kitchen,hotel,2024-11-04,autumn,5,"Outstanding winter sports resort. Equipment rental top-notch, ski guides knowledgeable.",positive,87,5
+REV-00389,Alpine Kitchen,restaurant,2024-11-06,autumn,2,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,6
+REV-00071,The Omnia,restaurant,2024-11-07,autumn,5,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,7
+REV-00211,Zum See,hotel,2024-11-08,autumn,1,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,3
+REV-00308,Alpine Kitchen,restaurant,2024-11-09,autumn,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,1
+REV-00232,The Omnia,hotel,2024-11-11,autumn,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,3
+REV-00161,Chez Vrony,restaurant,2024-11-12,autumn,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,2
+REV-00261,Zum See,restaurant,2024-11-14,autumn,5,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,4
+REV-00018,Zum See,restaurant,2024-11-14,autumn,5,"From the moment we arrived, we felt like royalty. Immaculate room and heavenly spa.",positive,83,3
+REV-00450,Alpine Kitchen,restaurant,2024-11-17,autumn,3,"Mixed feelings. Views spectacular and spa lovely, but restaurant overpriced and service slow.",neutral,93,0
+REV-00164,The Omnia,restaurant,2024-11-17,autumn,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,3
+REV-00012,Chez Vrony,hotel,2024-11-19,autumn,4,"Decent hotel, good location. Room clean but small. Standard mountain resort experience.",neutral,87,17
+REV-00175,The Omnia,hotel,2024-11-21,autumn,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,5
+REV-00007,Grand Hotel Zermatterhof,restaurant,2024-11-24,autumn,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00443,Grand Hotel Zermatterhof,hotel,2024-11-24,autumn,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,2
+REV-00124,Grand Hotel Zermatterhof,restaurant,2024-11-25,autumn,2,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
+REV-00254,Alpine Kitchen,hotel,2024-11-26,autumn,2,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,1
+REV-00193,Zum See,restaurant,2024-11-28,autumn,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,11
+REV-00400,Chez Vrony,hotel,2024-12-01,winter,1,Found hair in soup. Waiter seemed annoyed rather than apologetic. Manager never appeared.,negative,89,7
+REV-00404,The Omnia,hotel,2024-12-06,winter,3,"Hit or miss. First visit great, second disappointing. Inconsistency is the issue.",neutral,81,8
+REV-00337,The Omnia,restaurant,2024-12-07,winter,5,Five stars well deserved. Best breakfast buffet ever — fresh pastries and local cheeses.,positive,88,9
+REV-00053,Alpine Kitchen,hotel,2024-12-08,winter,3,"Standard tourist restaurant fare. Nothing offensive, nothing memorable. Typical for the area.",neutral,93,14
+REV-00024,Grand Hotel Zermatterhof,restaurant,2024-12-11,winter,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,2
+REV-00259,Alpine Kitchen,restaurant,2024-12-11,winter,4,"Best fondue I have ever had. Rich cheese blend, creative bread selection, exceptional wine pairing.",positive,99,4
+REV-00101,Mont Cervin Palace,hotel,2024-12-15,winter,2,"Food arrived cold. Sent back, replacement barely warm. Manager offered insulting 10% discount.",negative,94,0
+REV-00120,Chez Vrony,restaurant,2024-12-17,winter,1,"Pool area overcrowded and poorly maintained. Broken loungers, no towels available.",negative,82,3
+REV-00487,Mont Cervin Palace,restaurant,2024-12-17,winter,1,Severely overpriced. Mountain view room faced parking lot. Stale bread at breakfast.,negative,84,0
+REV-00135,Chez Vrony,restaurant,2024-12-18,winter,2,Noise from construction was unbearable. No room change offered. Will not return.,negative,80,14
+REV-00474,Grand Hotel Zermatterhof,hotel,2024-12-19,winter,5,Absolutely stunning mountain views. Staff went above and beyond. Unforgettable experience!,positive,90,11
+REV-00074,Alpine Kitchen,restaurant,2024-12-20,winter,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,8
+REV-00300,Chez Vrony,restaurant,2024-12-26,winter,5,Service was impeccable. Waiter knowledgeable about every dish. Genuine warmth.,positive,78,0
+REV-00429,Mont Cervin Palace,restaurant,2024-12-26,winter,1,Rude reception staff bothered by questions. Zero hospitality spirit.,negative,68,2
+REV-00271,Mont Cervin Palace,restaurant,2024-12-27,winter,4,Exceptional wellness experience. Alpine herb sauna was magical.,positive,63,8
+REV-00469,Findlerhof,restaurant,2024-12-28,winter,4,Perfect family vacation. Kids club was fantastic. Spacious family suite.,positive,72,1
+REV-00461,Alpine Kitchen,restaurant,2024-12-28,winter,2,Most overpriced meal in Switzerland. Simple pasta for 48 CHF tasted from a jar. Tourist trap.,negative,93,0
+REV-00219,The Omnia,hotel,2024-12-29,winter,3,"Location perfect, building beautiful. But rooms need updating. Good bones, needs investment.",neutral,92,5
+REV-00402,Findlerhof,hotel,2024-12-30,winter,2,"Extremely disappointed for the price. Room was dated, carpet stained, bathroom not cleaned properly.",negative,100,11
+REV-00022,Chez Vrony,hotel,2024-12-31,winter,1,WiFi practically non-existent in rooms. Dealbreaker for business travelers.,negative,75,0
